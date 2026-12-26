@@ -21,7 +21,6 @@ const SERVICES = [
   ['Motion Graphics', 'Your numbers, moving.'],
   ['3D Animation', 'Things no camera can film.'],
   ['AI Images', 'The photoshoot without the shoot.'],
-  ['AI Film', 'The scene you could never afford.'],
   ['Sound Design', 'Half the edit is what you hear.'],
   ['Thumbnails', 'The cover gets judged. We plan for it.'],
   ['Carousels', 'Swipe. Swipe. Save.'],
